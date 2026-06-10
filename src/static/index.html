@@ -8,9 +8,42 @@
   </head>
   <body>
     <header>
-      <h1>Mergington High School</h1>
-      <h2>Extracurricular Activities</h2>
+      <div class="header-top">
+        <div>
+          <h1>Mergington High School</h1>
+          <h2>Extracurricular Activities</h2>
+        </div>
+        <div id="user-section" class="user-section">
+          <button id="login-btn" class="auth-btn">Login</button>
+          <div id="user-info" class="user-info hidden">
+            <span id="user-name"></span>
+            <button id="logout-btn" class="auth-btn">Logout</button>
+          </div>
+        </div>
+      </div>
     </header>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>Teacher Login</h3>
+          <button id="close-modal" class="close-btn">&times;</button>
+        </div>
+        <form id="login-form" class="modal-body">
+          <div class="form-group">
+            <label for="login-username">Username:</label>
+            <input type="text" id="login-username" required placeholder="Enter your username" />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password:</label>
+            <input type="password" id="login-password" required placeholder="Enter your password" />
+          </div>
+          <div id="login-error" class="error-message hidden"></div>
+          <button type="submit" class="submit-btn">Login</button>
+        </form>
+      </div>
+    </div>
 
     <main>
       <section id="activities-container">

@@ -1,0 +1,22 @@
+{
+  "teachers": [
+    {
+      "username": "teacher1",
+      "password": "$2b$12$YourHashedPasswordHere1",
+      "email": "teacher1@mergington.edu",
+      "full_name": "Ms. Smith"
+    },
+    {
+      "username": "teacher2",
+      "password": "$2b$12$YourHashedPasswordHere2",
+      "email": "teacher2@mergington.edu",
+      "full_name": "Mr. Johnson"
+    },
+    {
+      "username": "admin",
+      "password": "$2b$12$YourHashedPasswordHere3",
+      "email": "admin@mergington.edu",
+      "full_name": "Administrator"
+    }
+  ]
+}
